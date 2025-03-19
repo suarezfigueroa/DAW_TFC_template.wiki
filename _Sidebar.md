@@ -2,5 +2,5 @@
 * [Manual de usuario](https://github.com/suarezfigueroa/DAW_TFC_proyecto/wiki/2.-Manual-de-usuario)
 * [Anexos](https://github.com/suarezfigueroa/DAW_TFC_proyecto/wiki/8.-Anexos)
 * [Ejemplo Documentación](https://github.com/suarezfigueroa/DAW_TFC_template/wiki/9.-Ejemplo-documentacion)
-  - [Anexo I](https://github.com/suarezfigueroa/DAW_TFC_template/wiki/9.1-Ejemplo.-Anexo-I.-Despliegue)
-  - [Anexo II](https://github.com/suarezfigueroa/DAW_TFC_template/wiki/9.1-Ejemplo.-Anexo-I.-Despliegue)
+  - [Anexo I: Despliegue](https://github.com/suarezfigueroa/DAW_TFC_template/wiki/9.1-Ejemplo.-Anexo-I.-Despliegue)
+  - [Anexo II: Manual de Usuario](https://github.com/suarezfigueroa/DAW_TFC_template/wiki/9.2-Anexo-II:-Manual-de-Usuario)
